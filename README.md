@@ -51,10 +51,10 @@ A (continuously updated) collection of references to Hi-C data and papers. Predo
 <details>
 <summary>Supplementary Data</summary>
 
-- [Supplementary Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC11694747/), downloaded in `data/Li_2024_TADs`
-  - `Supplemental_Table_S2.xlsx` - BED coordinates of 18,865 TADs, "chr", "TAD_Start", "TAD_End".
-  - `Supplemental_Table_S3.xlsx` - 14,764 TAD boundary locations of the Integrative Catalog. 5kb resolution, "boundary_start", "boundary_end", "boundary_score"
-  - `Supplemental_Table_S4.xlsx` - The comparison between our Integrative Catalog of TADs and the published TADs of human GM12878 released by ENCODE 
+- [Supplementary Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC11694747/) and [BED files (ZIP)](https://github.com/shilab/Hi-C-integrative-catalog/archive/refs/heads/catalog.zip), downloaded locally in `data/Li_2024_TADs` (not stored in this repository)
+  - [`Supplemental_Table_S2.xlsx`](https://pmc-oa-opendata.s3.amazonaws.com/PMC11694747.1/Supplemental_Table_S2.xlsx) - BED coordinates of 18,865 TADs, "chr", "TAD_Start", "TAD_End".
+  - [`Supplemental_Table_S3.xlsx`](https://pmc-oa-opendata.s3.amazonaws.com/PMC11694747.1/Supplemental_Table_S3.xlsx) - 14,764 TAD boundary locations of the Integrative Catalog. 5kb resolution, "boundary_start", "boundary_end", "boundary_score"
+  - [`Supplemental_Table_S4.xlsx`](https://pmc-oa-opendata.s3.amazonaws.com/PMC11694747.1/Supplemental_Table_S4.xlsx) - The comparison between our Integrative Catalog of TADs and the published TADs of human GM12878 released by ENCODE 
 
 |                         | LCLs catalog | GM12878 (Rao, et al) |
 |-------------------------|--------------|----------------------|
@@ -65,7 +65,7 @@ A (continuously updated) collection of references to Hi-C data and papers. Predo
 | TAD_median_size (kb)    | 150          | 185                  |
 | TAD_number_count        | 18,865       | 10,044               |
 
-  - `Supplemental_Table_S5.xlsx` - Summary statistics of the SV association tests with boundary scores, deletions and insertions
+  - [`Supplemental_Table_S5.xlsx`](https://pmc-oa-opendata.s3.amazonaws.com/PMC11694747.1/Supplemental_Table_S5.xlsx) - Summary statistics of the SV association tests with boundary scores, deletions and insertions
 
 </details>
 
@@ -307,7 +307,7 @@ http://mirnylab.mit.edu/
 
 ## BRCA
 
-- 3D genome reorganization during breast cancer progression from a nonmalignant state (MCF10A cells, "10A") to premalignant (MCF10AT1, "T1") and malignant (MCF10Ca1a, "C1") states. Hi-C combined with lamina-associated domains, epigenomic marks, gene expression. TADs are stable, but compartments and subcompartments switch and these are associated with gene expression. MYC is amplified and inserted into a highly active subcompartment on chromosome 10. <a name="tadcliques">[TAD clique](https://github.com/robomics/call_tad_cliques)</a> analysis shows changes in clique size and frequency, association with B-type subcompartments. Chrom3D genome modeling, integrating with nuclear lamina interactions (LADs, Lamin B1 ChIP-seq), major differences between 10A vs. T1 and C1 cells. Improvement of many tools. [Code](https://github.com/paulsengroup/2022-mcf10a-cancer-progression). Data: [GSE246689](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246689) - processed gene expression; [GSE246599](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246599) - BED files of Lamin B1 ChIP-seq; [GSE247171](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247171) - reanalysis of public datasets; [GSE246947](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246947) - domains, subcompartments, TADs, cliques, .hic and .mcool files. <details>
+- 3D genome reorganization during breast cancer progression from a nonmalignant state (MCF10A cells, "10A") to premalignant (MCF10AT1, "T1") and malignant (MCF10Ca1a, "C1") states. Hi-C (on average >560 million pairwise interactions after filtering, 1-10kb resolution) combined with lamina-associated domains, epigenomic marks, gene expression. TADs are stable, but compartments and subcompartments switch and these are associated with gene expression. MYC is amplified and inserted into a highly active subcompartment on chromosome 10. <a name="tadcliques">[TAD clique](https://github.com/robomics/call_tad_cliques)</a> analysis shows changes in clique size and frequency, association with B-type subcompartments. Chrom3D genome modeling, integrating with nuclear lamina interactions (LADs, Lamin B1 ChIP-seq), major differences between 10A vs. T1 and C1 cells. Improvement of many tools. [Code](https://github.com/paulsengroup/2022-mcf10a-cancer-progression). Data: [GSE246689](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246689) - processed gene expression; [GSE246599](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246599) - BED files of Lamin B1 ChIP-seq; [GSE247171](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247171) - reanalysis of public datasets; [GSE246947](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE246947) - domains, subcompartments, TADs, cliques, .hic and .mcool files. <details>
     <summary>Paper</summary>
     Rossini, Roberto, Saleh Oshaghi, Maxim Nekrasov, Aurélie Bellanger, Renae Domaschenz, Yasmin Dijkwel, Mohamed Abdelhalim, et al. “Loss of Multilevel 3D Genome Organization during Breast Cancer Progression.” *Genome Research* 36, no. 1 (January 2026): 20–37. https://doi.org/10.1101/gr.280791.125.
 </details>
@@ -743,9 +743,9 @@ Genome Architecture Mapping data
 </details>
 
 - Ultraconserved elements analysis in the context of 3D genomic structures (TADs, boundaries, loop anchors). Enriched (observed/expected overlaps) in domains, depleted in boundaries, no enrichment in loops. Separate analysis for exonic, intronic, intergenic UCEs. Human and mouse Hi-C data. Supplementary tables - coordinates of UCEs, more. [rmccole/UCEs_genome_organization](https://github.com/rmccole/UCEs_genome_organization)
-    - `McCole_2018` - [Supplementary material](https://www.cell.com/action/showImagesData?pii=S2211-1247%2818%2930941-0)
-    - `mmc2.xlsx` - Table S1. Hi-C Datasets, genomic coordinates of human/mouse pooled domains/boundaries, cell-specific domains/boundaries
-    - `mmc3.xlsx` - Table S2. Depletion/Enrichment Analysis. "C" and "D" sheets have genomic coordinates of hg19/mm9 UCEs and their Intergenic/intronic/exonic subsets.
+    - `McCole_2018` - [Supplementary material](https://www.cell.com/action/showImagesData?pii=S2211-1247%2818%2930941-0), downloaded locally (not stored in this repository)
+    - [`mmc2.xlsx`](https://ars.els-cdn.com/content/image/1-s2.0-S2211124718309410-mmc2.xlsx) - Table S1. Hi-C Datasets, genomic coordinates of human/mouse pooled domains/boundaries, cell-specific domains/boundaries
+    - [`mmc3.xlsx`](https://ars.els-cdn.com/content/image/1-s2.0-S2211124718309410-mmc3.xlsx) - Table S2. Depletion/Enrichment Analysis. "C" and "D" sheets have genomic coordinates of hg19/mm9 UCEs and their Intergenic/intronic/exonic subsets.
 
     <details>
     <summary>Paper</summary>

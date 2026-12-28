@@ -195,6 +195,11 @@ http://mirnylab.mit.edu/
     Schmitt, Anthony D., Ming Hu, Inkyung Jung, Zheng Xu, Yunjiang Qiu, Catherine L. Tan, Yun Li, et al. “A Compendium of Chromatin Contact Maps Reveals Spatially Active Regions in the Human Genome.” *Cell Reports* 17, no. 8 (November 2016): 2042–59. https://doi.org/10.1016/j.celrep.2016.10.061.
 </details>
 
+- Chromatin reorganization during differentiation of human embryonic stem cells. H1 ESCs and four H1-derived lineages, two biological replicates each. TADs are stable, but interactions within and between them change, and 36% of A/B compartments are altered. Allele-resolved chromatin states and gene expression. [GSE52457](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE52457) <details>
+    <summary>Paper</summary>
+    Dixon, Jesse R., Inkyung Jung, Siddarth Selvaraj, Yin Shen, Jessica E. Antosiewicz-Bourget, Ah Young Lee, Zhen Ye, et al. “Chromatin Architecture Reorganization during Stem Cell Differentiation.” *Nature* 518, no. 7539 (February 19, 2015): 331–36. https://doi.org/10.1038/nature14222.
+</details>
+
 - Hi-C map of over one million long-range interactions at 5-10kb resolution in IMR90 fibroblasts, before and after TNF-alpha stimulation. TNF-alpha-responsive enhancers contact their target promoters before signalling. Also ChIP-seq and GRO-seq. [GSE43070](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43070) <details>
     <summary>Paper</summary>
     Jin, Fulai, Yan Li, Jesse R. Dixon, Siddarth Selvaraj, Zhen Ye, Ah Young Lee, Chia-An Yen, Anthony D. Schmitt, Celso A. Espinoza, and Bing Ren. “A High-Resolution Map of the Three-Dimensional Chromatin Interactome in Human Cells.” *Nature* 503, no. 7475 (November 14, 2013): 290–94. https://doi.org/10.1038/nature12644.
@@ -436,6 +441,11 @@ Search query for any type of Hi-C data, e.g., [human brain Hi-C](https://www.enc
     Haarhuis, Judith H. I., Robin H. van der Weide, Vincent A. Blomen, J. Omar Yáñez-Cuna, Mario Amendola, Marjon S. van Ruiten, Peter H. L. Krijger, et al. “The Cohesin Release Factor WAPL Restricts Chromatin Loop Extension.” *Cell* 169, no. 4 (May 2017): 693–707.e14. https://doi.org/10.1016/j.cell.2017.04.013.
 </details>
 
+- Allele-specific Hi-C of the inactive X chromosome in mouse ESCs and neural progenitor cells (129 x Cast). The inactive X lacks A/B compartments and TADs, except around genes escaping inactivation, and forms two mega-domains separated by a boundary containing the DXZ4 macrosatellite. Role of Xist. Also, allele-specific ATAC-seq and RNA-seq. [GSE72697](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72697) <details>
+    <summary>Paper</summary>
+    Giorgetti, Luca, Bryan R. Lajoie, Ava C. Carter, Mikael Attia, Ye Zhan, Jin Xu, Chong Jian Chen, et al. “Structural Organization of the Inactive X Chromosome in the Mouse.” *Nature* 535, no. 7613 (July 2016): 575–79. https://doi.org/10.1038/nature18589.
+</details>
+
 - Seven Hi-C replicates of the GM12878 cell line, [GEO GSE62742](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE62742) <details>
     <summary>Paper</summary>
     Grubert, Fabian, Judith B. Zaugg, Maya Kasowski, Oana Ursu, Damek V. Spacek, Alicia R. Martin, Peyton Greenside, et al. “Genetic Control of Chromatin States in Humans Involves Local and Distal Chromosomal Interactions.” *Cell* 162, no. 5 (August 2015): 1051–65. https://doi.org/10.1016/j.cell.2015.07.048.
@@ -579,6 +589,16 @@ Search query for any type of Hi-C data, e.g., [human brain Hi-C](https://www.enc
     Paulsen, Jonas, Tharvesh M. Liyakat Ali, Maxim Nekrasov, Erwan Delbarre, Marie-Odile Baudement, Sebastian Kurscheid, David Tremethick, and Philippe Collas. “Long-Range Interactions between Topologically Associating Domains Shape the Four-Dimensional Genome during Differentiation.” *Nature Genetics* 51, no. 5 (May 2019): 835–43. https://doi.org/10.1038/s41588-019-0392-0.
 </details>
 
+- Pathway of mitotic chromosome formation. Hi-C time course and imaging of synchronized chicken DT40 cells entering mitosis, in duplicate, polymer simulations. Interphase organization is lost in prophase, ~60kb loops form, then ~80kb inner loops nest within ~400kb outer loops in prometaphase, helical arrangement. Depletion of condensin I and II (auxin-inducible degron) shows their distinct roles. [GSE102740](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102740) <details>
+    <summary>Paper</summary>
+    Gibcus, Johan H., Kumiko Samejima, Anton Goloborodko, Itaru Samejima, Natalia Naumova, Johannes Nuebler, Masato T. Kanemaki, et al. “A Pathway for Mitotic Chromosome Formation.” *Science* 359, no. 6376 (February 9, 2018): eaao6135. https://doi.org/10.1126/science.aao6135.
+</details>
+
+- Transcriptomes, DNA methylomes (STEM-seq), and Hi-C of early lineages in pre-, peri-, and postimplantation mouse embryos. Global demethylation and remethylation correlate with chromatin compartments. Allele- and lineage-specific de novo methylation. [GSE76505](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76505) <details>
+    <summary>Paper</summary>
+    Zhang, Yu, Yunlong Xiang, Qiangzong Yin, Zhenhai Du, Xu Peng, Qiujun Wang, Miguel Fidalgo, et al. “Dynamic Epigenomic Landscapes during Early Lineage Specification in Mouse Embryos.” *Nature Genetics* 50, no. 1 (January 2018): 96–105. https://doi.org/10.1038/s41588-017-0003-x.
+</details>
+
 - Developmental time course Hi-C. Data in preimplantation embryos at the following stages: gametes (sperm and MII oocyte), pronuclear stage 5 (PN5) zygotes, early 2-cell, late 2-cell, 8-cell, inner cell masses (ICM), and mouse embryonic stem cells (mES). Low-input Hi-C technology (sisHi-C). TADs are initially absent, then gradually appear. HiCPro mapping, Pearson correlation on low-resolution matrices, allele resolving. Data:  [GEO GSE82185](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE82185) <details>
     <summary>Paper</summary>
     Du, Zhenhai, Hui Zheng, Bo Huang, Rui Ma, Jingyi Wu, Xianglin Zhang, Jing He, et al. “Allelic Reprogramming of 3D Chromatin Architecture during Early Mammalian Development.” *Nature* 547, no. 7662 (July 2017): 232–35. https://doi.org/10.1038/nature23263.
@@ -621,9 +641,19 @@ Search query for any type of Hi-C data, e.g., [human brain Hi-C](https://www.enc
     Jung, Inkyung, Anthony Schmitt, Yarui Diao, Andrew J. Lee, Tristin Liu, Dongchan Yang, Catherine Tan, et al. “A Compendium of Promoter-Centered Long-Range Chromatin Interactions in the Human Genome.” *Nature Genetics* 51, no. 10 (October 2019): 1442–49. https://doi.org/10.1038/s41588-019-0494-8.
 </details>
 
+- Promoter capture Hi-C of mouse ESCs, epiblast stem cells (EpiSCs), and Nanog-/- ESCs, two biological replicates each. Super-enhancers form networks contacting multiple promoters, which are rewired between pluripotent states. Long-range promoter-super-enhancer interactions are more prevalent in ESCs and partly depend on Nanog. CHiCAGO for calling interactions. [GSE103053](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103053) <details>
+    <summary>Paper</summary>
+    Novo, Clara Lopes, Biola-Maria Javierre, Jonathan Cairns, Anne Segonds-Pichon, Steven W. Wingett, Paula Freire-Pritchett, Mayra Furlan-Magaril, Stefan Schoenfelder, Peter Fraser, and Peter J. Rugg-Gunn. “Long-Range Enhancer Interactions Are Prevalent in Mouse Embryonic Stem Cells and Are Reorganized upon Pluripotent State Transition.” *Cell Reports* 22, no. 10 (March 2018): 2615–27. https://doi.org/10.1016/j.celrep.2018.02.040.
+</details>
+
 - <a name="pchic">Promoter capture Hi-C in 17 blood cell types.</a> Chromatin interactions are cell type-specific. >50% interactions are one-to-one. Enriched in H3K27ac and H3K4me1 (active enhancers). GWAS loci enriched in PIRs. Table S3 lists prioritized genes/SNPs, for autoimmune diseases. HiCUP, CHiCAGO processing. More than 2,500 potential disease-associated genes are linked to GWAS SNPs. [Raw](https://ega-archive.org/studies/EGAS00001001911) and [processed](https://osf.io/u8tzp/) data. <details>
     <summary>Paper</summary>
     Javierre, Biola M., Oliver S. Burren, Steven P. Wilder, Roman Kreuzhuber, Steven M. Hill, Sven Sewitz, Jonathan Cairns, et al. “Lineage-Specific Genome Architecture Links Enhancers and Non-Coding Disease Variants to Target Gene Promoters.” *Cell* 167, no. 5 (November 2016): 1369–1384.e19. https://doi.org/10.1016/j.cell.2016.09.037.
+</details>
+
+- Genomic duplications can form new TADs (neo-TADs). Capture Hi-C and 4C-seq of duplications at the Sox9/Kcnj locus, mouse embryonic limbs (E12.5, mutants and wild type) and patient fibroblasts. Duplications within a TAD increase contacts without changing TAD structure, while duplications extending over the boundary form an insulated neo-TAD. Capture Hi-C data at [GSE78072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE78072) <details>
+    <summary>Paper</summary>
+    Franke, Martin, Daniel M. Ibrahim, Guillaume Andrey, Wibke Schwarzer, Verena Heinrich, Robert Schöpflin, Katerina Kraft, et al. “Formation of New Chromatin Domains Determines Pathogenicity of Genomic Duplications.” *Nature* 538, no. 7624 (October 2016): 265–69. https://doi.org/10.1038/nature19800.
 </details>
 
 # Single-cell Hi-C
